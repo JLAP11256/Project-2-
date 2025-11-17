@@ -3,8 +3,8 @@ def linear(m, x, b):
     return y
 
 def slope_units(x_units, y_units):
-    print(x_units + "/" + y_units.rstrip('s')) 
+    return y_units + "/" + x_units.rstrip('s') 
 
 def print_equation(m, b, y_units, x_units):
-    print("The equation of the line is y = ", m, slope_units(), b)
+    print("The equation of the line is y = ", m, slope_units(x_units, y_units), "+", b)
     
